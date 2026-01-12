@@ -1,5 +1,9 @@
 function welcome(name: string) {
-    console.log('welcome:' + name)
+    const user = {
+        name: name,
+    }
+    const nameobj = user.name
+    console.log('welcome:' + nameobj)
 }
 
 welcome('saty')
