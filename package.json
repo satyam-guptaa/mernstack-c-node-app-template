@@ -1,11 +1,10 @@
 {
     "name": "authservice",
-    "type": "module",
     "version": "1.0.0",
     "description": "user management service",
     "main": "index.js",
     "scripts": {
-        "dev": "node src/server.js",
+        "dev": "nodemon src/server.ts",
         "format:fix": "prettier . --write",
         "format:check": "prettier. --check",
         "lint:check": "eslint .",
@@ -17,11 +16,14 @@
     "license": "ISC",
     "devDependencies": {
         "@eslint/js": "^9.39.2",
+        "@types/express": "^5.0.6",
         "@types/node": "^25.0.6",
         "eslint": "^9.39.2",
         "husky": "^9.1.7",
         "lint-staged": "^16.2.7",
+        "nodemon": "^3.1.11",
         "prettier": "3.7.4",
+        "ts-node": "^10.9.2",
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.52.0"
     },
@@ -32,6 +34,7 @@
         ]
     },
     "dependencies": {
-        "dotenv": "^17.2.3"
+        "dotenv": "^17.2.3",
+        "express": "^5.2.1"
     }
 }
