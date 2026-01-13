@@ -7,7 +7,6 @@ const startServer = () => {
     try {
         app.listen(PORT, () => {
             logger.info('Listening on port', { port: PORT })
-            logger.error('Listening on port', { port: PORT })
         })
     } catch (error) {
         console.log(error)
