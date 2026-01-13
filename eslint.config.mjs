@@ -13,6 +13,9 @@ export default defineConfig(
             'eslint.config.mjs',
             'dist',
             'node_modules',
+            'app.spec.ts',
+            'jest.config.js',
+            'tsconfig.json',
         ],
     },
     // Base JS rules
